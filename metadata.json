@@ -1,0 +1,6 @@
+{
+  "name": "Koperasi Rakyat",
+  "description": "Aplikasi absensi karyawan Koperasi Rakyat Bersama Bangun Bangsa dengan scan barcode NIK, auto-isi nama dari Sheet Data_Karyawan, kamera selfie, dan geofencing GPS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

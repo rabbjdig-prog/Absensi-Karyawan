@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Koperasi Rakyat</string>
+    <string name="permission_title">Izin Kamera &amp; Lokasi Diperlukan</string>
+    <string name="permission_subtitle">Koperasi Rakyat Bersama Bangun Bangsa membutuhkan akses kamera depan untuk foto selfie/scan barcode dan lokasi GPS akurat untuk memverifikasi jarak dari kantor (maksimal 100 meter).</string>
+    <string name="permission_camera_label">Kamera Depan</string>
+    <string name="permission_camera_desc">Mengambil foto selfie langsung saat Clock In dan Clock Out.</string>
+    <string name="permission_location_label">Lokasi GPS Presisi</string>
+    <string name="permission_location_desc">Memastikan posisi berada di dalam jangkauan radius kantor.</string>
+    <string name="permission_grant_button">Berikan Izin &amp; Lanjutkan</string>
+    <string name="permission_open_settings_button">Buka Pengaturan Aplikasi</string>
+    <string name="permission_continue_anyway">Lanjutkan ke Halaman Web</string>
+    <string name="permission_denied_banner">Beberapa izin belum diberikan. Anda dapat mengaktifkannya di Pengaturan agar kamera dan GPS berfungsi.</string>
+    <string name="app_bar_refresh">Muat ulang</string>
+    <string name="app_bar_permissions_ok">Kamera &amp; GPS Aktif</string>
+    <string name="app_bar_permissions_limited">Izin Terbatas</string>
+</resources>
